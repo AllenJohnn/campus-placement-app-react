@@ -1,21 +1,20 @@
 import React from "react";
+import NavBar from "./NavBar";
 
 function AddRegistration() {
   return (
     <div>
-      <div>
-        <NavBar />
-      </div>
+        <NavBar/>
       <div className="container">
         <div className="row">
           <div className="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
-            <div className="row">
+            <div className="row g-3">
               <div className="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
                 <label htmlFor="" className="form-label">Registration Number</label>
                 <input type="text" className="form-control" />
               </div>
               <div className="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
-                <label htmlFor="" className="form-label">Full Name </label>
+                <label htmlFor="" className="form-label">Full Name</label>
                 <input type="text" className="form-control" />
               </div>
               <div className="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">

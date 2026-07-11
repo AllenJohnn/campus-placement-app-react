@@ -1,12 +1,10 @@
 import React from 'react'
+import NavBar from './NavBar'
 
-const Deletereg = () => {
+const DeleteReg = () => {
   return (
       <div>
-      <div>
         <NavBar/>
-      <div>
-        
       <div className="container" style={{paddingTop:10,marginTop:50}}>
         <h1 align="center" style={{marginBottom:50}}> Remove Student</h1>
         <div className="row justify-content-center ">
@@ -24,7 +22,7 @@ const Deletereg = () => {
 
 
                         <label htmlFor="" className="form-label"></label>
-                        <button className="btn btn-danger">Remove </button>
+                        <button className="btn btn-danger">Remove</button>
 
                     </div>
                 </div>
@@ -34,9 +32,7 @@ const Deletereg = () => {
         </div>
       </div>
     </div>
-    </div>
-    </div>
   )
 }
 
-export default Deletereg
+export default DeleteReg

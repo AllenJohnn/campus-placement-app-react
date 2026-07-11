@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-// import NavBar from './NavBar';
+import NavBar from './NavBar';
 import axios from 'axios';
 
 const ViewStudents = () => {
@@ -20,13 +20,13 @@ const ViewStudents = () => {
     }, []);
 
     return (
-        <div>
-            {/* <NavBar /> */}
-            <div className="container-fluid px-4 mt-4">
-                <h2 className="mb-4 text-center">Student Placement Details</h2>
+        <div style={{ minHeight: '100vh', backgroundColor: '#ffffff' }}>
+            <NavBar />
+            <div className="container-fluid px-4 py-4">
+                <h2 className="mb-4 text-center text-secondary">Student Placement Details</h2>
                 <div className="table-responsive w-100">
-                    <table className="table table-bordered table-striped table-hover align-middle w-100">
-                        <thead className="table-dark">
+                    <table className="table table-bordered table-striped table-hover align-middle w-100 bg-white">
+                        <thead style={{ backgroundColor: '#e5e7eb', color: '#4b5563' }}>
                             <tr>
                                 <th scope="col">#</th>
                                 <th scope="col">Reg No</th>
