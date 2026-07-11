@@ -25,7 +25,7 @@ const Searchreg = () => {
 
 
                         <label htmlFor="" className="form-label"></label>
-                        <button className="btn btn-primary">Search</button>
+                        <button className="btn btn-primary">Search </button>
 
                     </div>
                 </div>
