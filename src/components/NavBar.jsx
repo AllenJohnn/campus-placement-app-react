@@ -33,6 +33,7 @@ function NavBar() {
                             to="AddRegistration"
                           >
                             Add Registration
+                            
                           </Link>
                         </li>
                         <li class="nav-item">
