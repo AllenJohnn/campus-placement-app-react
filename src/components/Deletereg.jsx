@@ -24,7 +24,7 @@ const Deletereg = () => {
 
 
                         <label htmlFor="" className="form-label"></label>
-                        <button className="btn btn-danger">Remove</button>
+                        <button className="btn btn-danger">Remove </button>
 
                     </div>
                 </div>
